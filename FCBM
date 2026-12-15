@@ -154,15 +154,9 @@ http://151.80.18.177:86/France_2_HD/index.m3u8
 #EXTINF:-1 tvg-id="FoxDeportes.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/FOX_Deportes_logo.png" group-title="Deportes",Fox Deportes
 
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Fox_Sports_Argentina_2023.svg/800px-Fox_Sports_Argentina_2023.svg.png" group-title="Deportes",Fox Sports
-http://181.13.252.102:8000/play/a07j/index.m3u8
+http://45.188.229.33:8000/play/a1dh/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports2.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Fox_Sports_2_Argentina_2023.svg/1024px-Fox_Sports_2_Argentina_2023.svg.png" group-title="Deportes",Fox Sports 2
-http://181.13.252.102:8000/play/a05c/index.m3u8
-#EXTINF:-1 tvg-id="FoxSports1.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Fox_Sports_1_logo.svg/1280px-Fox_Sports_1_logo.svg.png" group-title="Deportes",Fox Sports 1 Centro
-http://209.87.175.160:5001/play/a0m2/index.m3u8
-#EXTINF:-1 tvg-id="FoxSports1.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Fox_Sports_1_logo.svg/1280px-Fox_Sports_1_logo.svg.png" group-title="Deportes",Fox Sports 1 Centro
-http://181.209.96.155:10000/play/a15b/index.m3u8
-#EXTINF:-1 tvg-id="FoxSports2.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Fox_Sports_2_Logo_2022.png" group-title="Deportes",Fox Sports 2 Centro 
-http://209.87.175.160:5001/play/a0m3/index.m3u8
+http://45.188.229.33:8000/play/a1b1/index.m3u8
 #EXTINF:-1 tvg-id="FVidal.pe" tvg-logo="https://files.kick.com/images/user/41189386/profile_image/conversion/ab20ea29-1496-4b15-af1b-995778d93f10-fullsize.webp" group-title="Kick",FrancoVidalAlcalde : ⚽🔥 PICHANGA: FRANCO VIDAL & FRITZ  VS NIÑO VIEJO 💪😎 
 https://sae13.playlist.live-video.net/v1/playlist/CvAFzpvMbQab7aeAWc3Su2ltAyETUeVSVGRuhZ1fG8mMOzf-HZrP6WfXJ7WmjHt5kD2gKILRwgxDp1r94kZtN1gV96lZtFp55Tbe-MqVW4YvhBJtpfV6W1U-o9XRG0e_jaR4yGka5lWwRFwa3rdVwW2kq2sXFK2hX_FVaMZJLiz33jKzLOfQOWmlyL7i7caWq1r5HCoipWXagcfD4owp92W6TYDGUYcMh49HDEMlSks_sga8y-Y6dZBQH5mw-tdC6nc7YTqmwrIZME1ozgGaAAEwbDIGpycrSqsAh2XMmy0qF04k_BKoWkc1Ko8daZUIkeTfw0apd70YyE9Zi-UCh_jDonhzZv-S_O8L2wYY3Axa4W41DWyei94-IESwmZpdfTHZi_AEy1_trCVMerZuGtqhLYE2Jyutg9xGOiYr1fgywkDqXs2Czc3G-u0yfaG8fdeW9pwG6nM5IxjQ3wWP6Db8P2blVW9yv2sCYXN49sbDgWWdeYPNYzV_3hmKA-o8O6yNhhQ3db-GgHRkW3BtsZDskbLc3VM8GvkXtiXWawFibFXvT0IMRoQAxTEAVWKQlgUflthwfF6LNnjJukaTFz2EQbh9j42mVFC9H1Vi0qWzwu7FC7KGZZNDfh8Han4B_BDtCGktX6xsMY8sfD49ewRmPJ8f7IDK8waGlxqSYLD_G8Cx_0OC80ms9SoQa7jVv9JgkeVxCGrh0KPPBkEelNVmzs7zdqbfQqBpSo58Dq-OPOkV_kP-EYfk_jTS8mp3D_gWN9jkWtEu2fH4u5UjzRvVuFVLaoNBA3kyApkbQWgdW963b0BEWd_C-iXt2WBpI-pRYUpPHhkfPUKRkXRix6b7pJ4Q9paL6ACYtX-aIjgO4z9ygVEUq7OEWhJVhzBMghvm2-wMjQ4-f1R2_uqt8W4VhC22PBavIlBRIBt3P7mcLZ36JJGcIpCwYwjz79iyF9wzccSIymnI5uvl7wLw4htbL0lbJesJ4BuTQ3yJFbIs3PcaDGZ0wSk8XW0yGGzh6iABKgl1cy1lYXN0LTIwpA4.m3u8
 #EXTINF:-1 tvg-id="FX.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/1280px-FX_International_logo.svg.png" group-title="Peliculas y Series",FX
@@ -253,6 +247,10 @@ http://201.230.137.204:8000/play/a0iy/index.m3u8
 http://148.222.228.3:9000/play/a09u/index.m3u8
 #EXTINF:-1 tvg-id="MovistarDeportes.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Movistar_Deportes.svg/1920px-Movistar_Deportes.svg.png" group-title="Deportes",Movistar Deportes
 http://190.232.196.147:8000/play/a05b/index.m3u8
+#EXTINF:-1 tvg-id="FOXSports.mx" tvg-logo="https://abc.doas.top/picons/fox-sports1-mx.png" group-title="Deportes",Nación Deportes
+http://190.61.34.164:8000/play/a01l/index.m3u8
+#EXTINF:-1 tvg-id="FOXSports2.mx" tvg-logo="https://abc.doas.top/picons/fox-sports2-mx.png" group-title="Deportes",Nación Deportes 2
+http://190.61.34.164:8000/play/a01m/index.m3u8
 #EXTINF:-1 tvg-id="NatGeo.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/1920px-Natgeologo.svg.png" group-title="Ciencia y Cultura",Nat Geo
 https://cors-proxy.cooks.fyi/https://streamer1.nexgen.bz/NAT_GEO/index.m3u8
 #EXTINF:-1 tvg-id="Nativa.pe" tvg-logo="https://static.claro.com.pe/img/logos/logo-nativa.jpg" group-title="Perú",Nativa
