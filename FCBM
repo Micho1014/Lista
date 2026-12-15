@@ -136,7 +136,7 @@ http://38.252.215.33:8000/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="ESPN 7 HD.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/1920px-ESPN_7_logo.svg.png" group-title="Deportes",ESPN 7
 http://38.252.215.33:8000/play/a00p/index.m3u8
 #EXTINF:-1 tvg-id="ESPNDEPORTES.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/1920px-ESPN_Deportes.svg.png" group-title="Deportes",ESPN DEPORTES
-http://168.228.44.241:9998/play/a0dz/index.m3u8
+https://gvav.pages.dev/apps/geil/channel/2648419344
 #EXTINF:-1 tvg-id="ESPNPREMIUM.us" tvg-logo="https://www.knett.com.ar/wp-content/uploads/2025/10/large.espnpremium.png.8498f795338c9167a556bd035cb560b0.png" group-title="Deportes",ESPN PREMIUM
 http://181.209.96.155:10000/play/a15c/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/36/Elgourmetlogo2015.png" group-title="Entretenimiento",El Gourmet
