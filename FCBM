@@ -184,7 +184,7 @@ http://38.190.100.202:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="HolaTV.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/%C2%A1HOLA%21TVlogo.jpg/1920px-%C2%A1HOLA%21TVlogo.jpg" group-title="Entretenimiento",Hola TV
 http://138.186.20.13:23200/play/a054
 #EXTINF:-1 tvg-id="JTBC.kr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/JTBC_logo.svg/1920px-JTBC_logo.svg.png" group-title="Internacionales",JTBC
-https://k227.jk-cdn.com/watch/live.m3u8?video=jtbc_540&sid=Al86jpnrfPFtYR16timQ0Vhk5hvtkJ3Nttobro41&secret=58d313cbc5c92c952af6002bfaba81e9&time=1766061066
+https://tving-live-o2-ktcdn.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzUwMjUzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=fGIDqVHSDL86edyWaYraH-kZIZj38mXsCdYHXCy7szPZv7t3wC-5XlTi-ygRgR6oWdnWedUAM13r4FW7hEY8ItklDRQsAhGzwphX11Lq5Ocst0Gm~pxFi4Dz0YQrcac6bJc8B6ZciuiIj9mdOtGZkNEXeZwr7l9PHfaErhgJyvx77BMDgULwbZAllzbQClrxsqHSHiNX6CdGdvO2kksKmM~vTdLpA3ijzyJoF-Km578PfTe70TyG3M5HMwe6daOPM1dgnuL~N3nP31dS3jjd~ZC0vyWYqh~O5j530EHW842RL29jvqiCUC9HfeacI1xwt1Q4a~dliS208vNDIL4TAg__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
 #EXTINF:-1 tvg-id="KCTV.kp" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/ad/Korean_Central_Television_2005.svg/1024px-Korean_Central_Television_2005.svg.png" group-title="Internacionales",KCTV
 https://kctv.koryofront.org/stream/index.m3u8
 #EXTINF:-1 tvg-id="KbyCJENM.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Pluto_TV_logo_2020.svg/1920px-Pluto_TV_logo_2020.svg.png" group-title="Internacionales",K-Content by CJ ENM 
@@ -206,8 +206,7 @@ https://kbsnlife.gscdn.kbs.co.kr/kbsnlife-02/kbsnlife-02_sd.m3u8?Policy=eyJTdGF0
 #EXTINF:-1 tvg-id="KBSStory.kr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/KBS_Story.svg/1920px-KBS_Story.svg.png" group-title="Internacionales",KBS Story
 https://kbsnw.gscdn.kbs.co.kr/kbsnw-02/kbsnw-02_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudy5nc2Nkbi5rYnMuY28ua3Iva2JzbnctMDIvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2OTQ0NDQ4NH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=YSGdkMhCIwdhVzm87fis5-pp0Frta-y0znDrf2WbBPdq3Vk~MsQaExtgXEPpt9kJ6ppqY9B5mTT6O415rFCoibdmlVZyHPS45c4XWPfrWZkiAFWQ5N2h~~BlHdpurwQVHqOn~rN3Wn4B2Iyew8QZVepR-Ft15fPxXnNmXCE7O-lnpLv7HWMV1Yt1U0ANu3ojUA4UEdc~eb-UPVTX0khlVDdPyU3zumgJ7PJqEVivxP4muaG4dFNj-6MZFx7VGvKyX7-0HD8r7dJFT4zAMnu7QS7DPPLLQHIGle4rh~WYaUV0B1PBQEs~VWrPw8h49us4WsYkdlZOb-i8hJNnWtLzjA__
 #EXTINF:-1 tvg-id="KBSNEWS24.kr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/KBS_24_logo.svg/250px-KBS_24_logo.svg.png" group-title="Internacionales",KBS News 24
-https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzg2MDU3MjgwfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=jwq05Rxi6jk-SaXqsFDRMyQt22s~KzIpPudK6phsBP0pMyIYXxWlg2Wvc3AtIssxKI~FHD6zT3DqdwN41UCVZ4An2rBLEd52ePe6NjER1k0HyyfeDv5K6i0Uy~sc91VqXXnmL7WY2jDdlpCVbgaD5~vjPxZld3e1GDD5~4VOmTjidsAFGY9vzz463SkA-C30tvx-mZod7SEHm87dDa8ibGw1IPDrHizc4Fo~85Pzya3hFFT0NPL9mIB4CF0zWn2mw1liNnd-co4YdwIbNVNn~Ujkrn-XGbwZpFBhQNevP~GkRamE~jTs-2o7IPHNGf84qzQhee7sOyIKAxx6LGF3LA__
-#EXTINF:-1 tvg-id="KBS World.hk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/KBS_World_%282009%29.svg/2560px-KBS_World_%282009%29.svg.png" group-title="Internacionales",KBS World
+https://tving-live-o2-xcdn.tving.com/o2/v1/019b91fde7c5153d78651307e41e2a/019b977c8b3a1eb80e79141423fc3b/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTgzNTA3MTMsInBhdGgiOiIvbzIifQ.QHY6BGA5QWPQ1t21TwnudPduU3v-0EZy0A-mF7g-88g#EXTINF:-1 tvg-id="KBS World.hk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/KBS_World_%282009%29.svg/2560px-KBS_World_%282009%29.svg.png" group-title="Internacionales",KBS World
 https://stream8.cinerama.uz/1448/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="KPOPCORN.kr" tvg-logo="https://cdn88-accio.its-newid.net/channel/newid_236/lg_channels/img/channel_logo/default/channel_logo.png" group-title="Internacionales",K-POPCORN
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=k-popcorn&channel_id=newid_236&mpf=0f755f5e-39af1962-450ea33a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=b97a27f4-0806f2da-1a19f271-7f766876&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
@@ -260,9 +259,9 @@ https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkmovi
 #EXTINF:-1 tvg-id="NHK.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/NHK_logo_2020.svg/800px-NHK_logo_2020.svg.png" group-title="Internacionales",NHK
 https://stream1.freetv.fun/nhk-world-premium-5.m3u8
 #EXTINF:-1 tvg-id="NHKBS.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/NHK_BS.png" group-title="Internacionales",NHK BS
-https://akariko.netgenx.site/stream/jp/nhk_bs/stream-output.m3u8?mode=hls
+https://coffee.linxei.biz.id/stream/jp/66f24750b031051a/stream-output.m3u8?mode=hls
 #EXTINF:-1 tvg-id="NHKBS4K.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/77/NHK_BSP4K.png" group-title="Internacionales",NHK BS 4K
-https://akariko.netgenx.site/stream/jp/nhk_bs4k/stream-output.m3u8?mode=hls
+https://coffee.linxei.biz.id/stream/jp/626228eccf223657/stream-output.m3u8?mode=hls
 #EXTINF:-1 tvg-id="NHKGeneralTv.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/NHK_logo_2020.svg/800px-NHK_logo_2020.svg.png" group-title="Internacionales",NHK General Tv
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTINF:-1 tvg-id="NHK.pe" tvg-logo="https://www3.nhk.or.jp/nhkworld/common/site_images/nw_webapp_1500x1500.png" group-title="Internacionales",NHK World Japan
@@ -364,11 +363,11 @@ https://7nyaler.streamhostingcdn.top/stream/40/index.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Logo_TF1_2013.svg/1920px-Logo_TF1_2013.svg.png" group-title="Internacionales",TF1
 http://151.80.18.177:86/TF1_HD/index.m3u8
 #EXTINF:-1 tvg-id="tvN.kr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_tvN.svg/1280px-Logo_tvN.svg.png" group-title="Internacionales",tvN
-https://pull.radartv.in/krcn/106-tvn/playlist.m3u8
+https://tving-live-o2-ktcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzUwMzM2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=bt20Dy1VAZ54xVh~~GdXSzQ3OTKvnwBWVIEmW14belJlwRwcafYR0yyDDS33D53LxpACil4ICCE3-fGU-IROB9GoXpI2EhwCJ9c12UNr35LvMq51M~Hf9vFjUcxMQitceaAvm2BXQSW7oWBWEOLoGQh97EpKfMAEsjCeeXlANyuGI6Rvnh7VkiZrYjj~C71VrllAtTuinXmNAVEphzb5m6NAqsK92h6o8ZqXBse263EoLepzcki-uaeCgylkS1dKZk8vWbCeXYxxfml5nI1aGQUdNZgq0M7IUe5M015qFih7vsdiK-O7Xhdb8K4ymEq1TNM83GUvfMk-frAdiRZnjQ__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
 #EXTINF:-1 tvg-id="tvNMovies.kr" tvg-logo="https://www.pngkey.com/png/full/107-1070871_tvn-movies-film.png" group-title="Internacionales",tvN Movies
 https://stream1.freetv.fun/tvn-movies-9.ctv
 #EXTINF:-1 tvg-id="TVTOKYO.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/1920px-TV_Tokyo_logo_2023.svg.png" group-title="Internacionales",TV Tokyo
-http://akariko.netgenx.site/stream/jp/bs_tv_tokyo/stream-output.m3u8?mode=hls
+https://coffee.linxei.biz.id/stream/jp/2a113506cdff0794/stream-output.m3u8?mode=hls
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/480px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports
 https://7nyaler.streamhostingcdn.top/stream/82/index.m3u8
 #EXTINF:-1 tvg-id="UniversalChannel.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1920px-Universal_TV_logo.svg.png" group-title="Peliculas y Series",Universal TV
