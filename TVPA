@@ -76,7 +76,7 @@ https://cablered.iptvperu.tv:1936/cablered/espn7_new/playlist.m3u8
 http://38.190.100.202:8000/play/a06n/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports2.ar" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/70/Fox_Sports_2_2026.png" group-title="Deportes",Fox Sports 2
 http://38.190.100.202:8000/play/a06o/index.m3u8
-EXTINF:-1 tvg-id="Liga1.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/L1-LOGO.svg/1280px-L1-LOGO.svg.png" group-title="Deportes",L1
+#EXTINF:-1 tvg-id="Liga1.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/L1-LOGO.svg/1280px-L1-LOGO.svg.png" group-title="Deportes",L1
 http://181.65.191.173:8069/play/a0go
 #EXTINF:-1 tvg-id="Liga1Max.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/L1MAX-LOGO.svg/1920px-L1MAX-LOGO.svg.png" group-title="Deportes",L1 Max
 http://38.190.100.202:8000/play/a013/index.m3u8
