@@ -87,7 +87,7 @@ http://177.10.184.60:8002/play/a01d/index.m3u8
 
 #EXTINF:-1 tvg-id="Willax.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/Willax_Televisi%C3%B3n.png" group-title="Nacional", 1.1 Willax
 https://cablered.iptvperu.tv:1936/cablered/willax-res.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://es.wikipedia.org/wiki/Latina_Televisi%C3%B3n#/media/Archivo:Latina_Television_-_Logotipo.png" group-title="Nacional", 2.1 Latina
+#EXTINF:-1 tvg-id="Latina.pe" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Latina_Television_-_Logotipo.png/960px-Latina_Television_-_Logotipo.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Nacional", 2.1 Latina
 https://jireh-2-hls-video-pe-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/latina/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="RppTV.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/RPP_TV_-_2017_logo.png" group-title="Nacional", 3.1 RPP TV
 https://jireh-5-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/rpptv/livestream0/chunks.m3u8?dpssid=b22255359906928ab1083734&sid=ba5t1l1xb214422942176949a28f7707b&ndvc=0
@@ -111,7 +111,7 @@ https://cablered.iptvperu.tv:1936/cablered/atvplus.stream/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/la_tele.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="VivaTV.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ab/PyW6vij-.jpg" group-title="Nacional", 11.1 Viva TV
 http://38.252.208.34:40000/play/a0ex/index.m3u8
-#EXTINF:-1 tvg-id="GlobalTv.pe" tvg-logo="https://es.wikipedia.org/wiki/Global_Televisi%C3%B3n#/media/Archivo:Global_logo_2019.png" group-title="Nacional", 13.1 Global
+#EXTINF:-1 tvg-id="GlobalTv.pe" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Global_logo_2019.png/960px-Global_logo_2019.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="Nacional", 13.1 Global
 https://cablered.iptvperu.tv:1936/cablered/global.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AtvSur.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/ATV_Sur_-_2018_logo_%28final%29.png/1920px-ATV_Sur_-_2018_logo_%28final%29.png" group-title="Nacional", 21.1 ATV Sur
 https://live-evg16.tv360.bitel.com.pe/bitel/atvsur_abr/bitel/atvsur_720p/chunks.m3u8
