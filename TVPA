@@ -29,7 +29,7 @@ http://38.190.100.202:8000/play/a0bc/index.m3u8
 http://45.171.64.30:8800/play/a016
 #EXTINF:-1 tvg-id="HBOPlusEste.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/1920px-Logohboplus2019.svg.png" group-title="Peliculas y Series",HBO +
 http://190.111.23.155:9999/play/a019
-#EXTINF:-1 tvg-id="HBOFamily.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/1024px-HBO_Family.svg.png" group-title="Peliculas y Series",HBO Family
+#EXTINF:-1 tvg-id="HBOFamily.co" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/1280px-HBO_Family.svg.png" group-title="Peliculas y Series",HBO Family
 http://38.190.100.202:8000/play/a0ba/index.m3u8
 #EXTINF:-1 tvg-id="HBOPop.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/1280px-HBO_Pop.svg.png" group-title="Peliculas y Series",HBO Pop
 http://181.65.191.173:8069/play/a0a6
@@ -37,13 +37,13 @@ http://181.65.191.173:8069/play/a0a6
 http://38.190.100.202:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/1920px-Star_Channel_2020.svg.png" group-title="Peliculas y Series",Star Channel 
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
-#EXTINF:-1 tvg-id="SONYREGIONAL.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/180px-Sony_Channel_Logo.png" group-title="Peliculas y Series",Sony Channel
+#EXTINF:-1 tvg-id="SONYREGIONAL.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png" group-title="Peliculas y Series",Sony Channel
 http://38.196.178.253:8093/play/a04j/index.m3u8
 #EXTINF:-1 tvg-id="Space.cl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/1920px-SpaceLogo.svg.png" group-title="Peliculas y Series",Space
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversal.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/74/StudioUniversal2016.png" group-title="Peliculas y Series",Studio Universal
 http://38.196.178.253:8093/play/a04k/index.m3u8
-#EXTINF:-1 tvg-id="TNT.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/TNT_%28TV_Channel%29.svg/800px-TNT_%28TV_Channel%29.svg.png" group-title="Peliculas y Series",TNT
+#EXTINF:-1 tvg-id="TNT.pe" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Peliculas y Series",TNT
 http://38.196.178.253:8093/play/a037/index.m3u8
 #EXTINF:-1 tvg-id="TNTSeries.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="Peliculas y Series",TNT Series
 http://38.196.178.253:8093/play/a03b/index.m3u8
@@ -82,10 +82,6 @@ http://181.65.191.173:8069/play/a0go
 http://38.190.100.202:8000/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="MovistarDeportes.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Movistar_Deportes.svg/1920px-Movistar_Deportes.svg.png" group-title="Deportes",Movistar Deportes
 http://38.190.100.202:8000/play/a07i/index.m3u8
-#EXTINF:-1 tvg-id="FOXSports.mx" tvg-logo="https://abc.doas.top/picons/fox-sports1-mx.png" group-title="Deportes",Nación Deportes
-http://190.61.34.164:8000/play/a01l/index.m3u8
-#EXTINF:-1 tvg-id="FOXSports2.mx" tvg-logo="https://abc.doas.top/picons/fox-sports2-mx.png" group-title="Deportes",Nación Deportes 2
-http://190.61.34.164:8000/play/a01m/index.m3u8
 #EXTINF:-1 tvg-id="CanalSkySports16.sv" tvg-logo="https://epg.pw/media/images/epg/2025/04/23/20250423022300132210_61.png" group-title="Deportes",Sky Sports LA LIGA
 http://177.10.184.60:8002/play/a01d/index.m3u8
 
